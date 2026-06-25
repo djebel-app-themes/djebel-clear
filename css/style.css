@@ -5,34 +5,34 @@
    ============================================ */
 :root {
     /* Colors */
-    --clear-bg: #ffffff;
-    --clear-bg-off: #fafafa;
-    --clear-text: #1a1a1a;
-    --clear-text-secondary: #6b6b6b;
-    --clear-text-meta: #999999;
-    --clear-border: #e5e5e5;
-    --clear-border-light: #f0f0f0;
-    --clear-link: #1a1a1a;
-    --clear-link-hover: #555555;
-    --clear-accent: #1a1a1a;
+    --djebel-theme-clear-bg: #ffffff;
+    --djebel-theme-clear-bg-off: #fafafa;
+    --djebel-theme-clear-text: #1a1a1a;
+    --djebel-theme-clear-text-secondary: #6b6b6b;
+    --djebel-theme-clear-text-meta: #999999;
+    --djebel-theme-clear-border: #e5e5e5;
+    --djebel-theme-clear-border-light: #f0f0f0;
+    --djebel-theme-clear-link: #1a1a1a;
+    --djebel-theme-clear-link-hover: #555555;
+    --djebel-theme-clear-accent: #1a1a1a;
 
     /* Typography */
-    --clear-font-serif: Georgia, 'Times New Roman', 'Noto Serif', serif;
-    --clear-font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-    --clear-font-size-body: 18px;
-    --clear-line-height-body: 1.8;
-    --clear-font-size-h1: 42px;
-    --clear-font-size-h2: 32px;
-    --clear-font-size-h3: 22px;
-    --clear-font-size-nav: 16px;
-    --clear-font-size-meta: 13px;
-    --clear-font-size-sidebar: 15px;
+    --djebel-theme-clear-font-serif: Georgia, 'Times New Roman', 'Noto Serif', serif;
+    --djebel-theme-clear-font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    --djebel-theme-clear-font-size-body: 18px;
+    --djebel-theme-clear-line-height-body: 1.8;
+    --djebel-theme-clear-font-size-h1: 42px;
+    --djebel-theme-clear-font-size-h2: 32px;
+    --djebel-theme-clear-font-size-h3: 22px;
+    --djebel-theme-clear-font-size-nav: 16px;
+    --djebel-theme-clear-font-size-meta: 13px;
+    --djebel-theme-clear-font-size-sidebar: 15px;
 
     /* Layout */
-    --clear-max-width: 1100px;
-    --clear-main-width: 68%;
-    --clear-sidebar-width: 27%;
-    --clear-gap: 5%;
+    --djebel-theme-clear-max-width: 1100px;
+    --djebel-theme-clear-main-width: 68%;
+    --djebel-theme-clear-sidebar-width: 27%;
+    --djebel-theme-clear-gap: 5%;
 }
 
 /* ============================================
@@ -49,11 +49,11 @@ html {
 }
 
 body {
-    font-family: var(--clear-font-serif);
-    font-size: var(--clear-font-size-body);
-    line-height: var(--clear-line-height-body);
-    color: var(--clear-text);
-    background: var(--clear-bg);
+    font-family: var(--djebel-theme-clear-font-serif);
+    font-size: var(--djebel-theme-clear-font-size-body);
+    line-height: var(--djebel-theme-clear-line-height-body);
+    color: var(--djebel-theme-clear-text);
+    background: var(--djebel-theme-clear-bg);
     margin: 0;
     padding: 0;
     -webkit-font-smoothing: antialiased;
@@ -68,9 +68,9 @@ img {
 /* ============================================
    Site Wrapper - Centered with 15% margins
    ============================================ */
-.clear-site-wrapper {
+.djebel-theme-clear-site-wrapper {
     width: 70%;
-    max-width: var(--clear-max-width);
+    max-width: var(--djebel-theme-clear-max-width);
     margin: 0 auto;
     padding: 0;
     min-height: 100vh;
@@ -81,51 +81,51 @@ img {
 /* ============================================
    Header
    ============================================ */
-.clear-header {
+.djebel-theme-clear-header {
     padding: 30px 0 20px 0;
 }
 
-.clear-header-inner {
+.djebel-theme-clear-header-inner {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-.clear-site-name {
-    font-family: var(--clear-font-sans);
+.djebel-theme-clear-site-name {
+    font-family: var(--djebel-theme-clear-font-sans);
     font-size: 18px;
     font-weight: 700;
     letter-spacing: 3px;
     text-transform: uppercase;
 }
 
-.clear-site-name-link {
-    color: var(--clear-text);
+.djebel-theme-clear-site-name-link {
+    color: var(--djebel-theme-clear-text);
     text-decoration: none;
 }
 
-.clear-site-name-link:hover {
-    color: var(--clear-text-secondary);
+.djebel-theme-clear-site-name-link:hover {
+    color: var(--djebel-theme-clear-text-secondary);
 }
 
 /* Header Separator */
-.clear-header-separator {
+.djebel-theme-clear-header-separator {
     height: 1px;
-    background: var(--clear-border);
+    background: var(--djebel-theme-clear-border);
     margin-bottom: 40px;
 }
 
 /* ============================================
    Navigation
    ============================================ */
-.clear-nav {
+.djebel-theme-clear-nav {
     background: transparent;
     padding: 0;
     margin: 0;
     border-radius: 0;
 }
 
-.clear-nav .dj-app-menu-nav {
+.djebel-theme-clear-nav .dj-app-menu-nav {
     list-style: none;
     margin: 0;
     padding: 0;
@@ -136,19 +136,19 @@ img {
     align-items: center;
 }
 
-.clear-nav .dj-app-menu-item {
+.djebel-theme-clear-nav .dj-app-menu-item {
     position: relative;
 }
 
-.clear-nav .dj-app-menu-link,
-.clear-nav .dj-app-menu-text {
+.djebel-theme-clear-nav .dj-app-menu-link,
+.djebel-theme-clear-nav .dj-app-menu-text {
     display: block;
     padding: 6px 14px;
     text-decoration: none;
     border-radius: 0;
-    color: var(--clear-text);
-    font-family: var(--clear-font-sans);
-    font-size: var(--clear-font-size-nav);
+    color: var(--djebel-theme-clear-text);
+    font-family: var(--djebel-theme-clear-font-sans);
+    font-size: var(--djebel-theme-clear-font-size-nav);
     font-weight: 500;
     letter-spacing: 0.5px;
     transition: color 0.2s;
@@ -157,28 +157,28 @@ img {
     box-shadow: none;
 }
 
-.clear-nav .dj-app-menu-link:hover {
-    color: var(--clear-text-secondary);
+.djebel-theme-clear-nav .dj-app-menu-link:hover {
+    color: var(--djebel-theme-clear-text-secondary);
     background: transparent;
     box-shadow: none;
 }
 
-.clear-nav .dj-app-menu-item-current .dj-app-menu-text {
-    color: var(--clear-text);
+.djebel-theme-clear-nav .dj-app-menu-item-current .dj-app-menu-text {
+    color: var(--djebel-theme-clear-text);
     font-weight: 700;
     background: transparent;
     box-shadow: none;
-    border-bottom: 2px solid var(--clear-text);
+    border-bottom: 2px solid var(--djebel-theme-clear-text);
     padding-bottom: 4px;
 }
 
 /* Submenu Dropdown */
-.clear-nav .dj-app-submenu {
+.djebel-theme-clear-nav .dj-app-submenu {
     position: absolute;
     top: 100%;
     left: 0;
-    background: var(--clear-bg);
-    border: 1px solid var(--clear-border);
+    background: var(--djebel-theme-clear-bg);
+    border: 1px solid var(--djebel-theme-clear-border);
     min-width: 180px;
     opacity: 0;
     visibility: hidden;
@@ -191,43 +191,43 @@ img {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
-.clear-nav .dj-app-menu-item:hover .dj-app-submenu {
+.djebel-theme-clear-nav .dj-app-menu-item:hover .dj-app-submenu {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
 }
 
-.clear-nav .dj-app-submenu .dj-app-menu-link,
-.clear-nav .dj-app-submenu .dj-app-menu-text {
+.djebel-theme-clear-nav .dj-app-submenu .dj-app-menu-link,
+.djebel-theme-clear-nav .dj-app-submenu .dj-app-menu-text {
     padding: 8px 16px;
     font-size: 13px;
 }
 
-.clear-nav .dj-app-submenu .dj-app-menu-link:hover {
-    background: var(--clear-bg-off);
+.djebel-theme-clear-nav .dj-app-submenu .dj-app-menu-link:hover {
+    background: var(--djebel-theme-clear-bg-off);
 }
 
 /* Dropdown arrow */
-.clear-nav .dj-app-menu-item:has(.dj-app-submenu) > .dj-app-menu-link::after,
-.clear-nav .dj-app-menu-item:has(.dj-app-submenu) > .dj-app-menu-text::after,
-.clear-nav .dj-app-menu-item-has-submenu > .dj-app-menu-link::after,
-.clear-nav .dj-app-menu-item-has-submenu > .dj-app-menu-text::after {
+.djebel-theme-clear-nav .dj-app-menu-item:has(.dj-app-submenu) > .dj-app-menu-link::after,
+.djebel-theme-clear-nav .dj-app-menu-item:has(.dj-app-submenu) > .dj-app-menu-text::after,
+.djebel-theme-clear-nav .dj-app-menu-item-has-submenu > .dj-app-menu-link::after,
+.djebel-theme-clear-nav .dj-app-menu-item-has-submenu > .dj-app-menu-text::after {
     content: "\25BE";
     margin-left: 4px;
     font-size: 0.8em;
 }
 
-.clear-nav .dj-app-submenu .dj-app-menu-link::after,
-.clear-nav .dj-app-submenu .dj-app-menu-text::after {
+.djebel-theme-clear-nav .dj-app-submenu .dj-app-menu-link::after,
+.djebel-theme-clear-nav .dj-app-submenu .dj-app-menu-text::after {
     content: none !important;
 }
 
 /* ============================================
    Content Wrapper - Two Column Layout
    ============================================ */
-.clear-content-wrapper {
+.djebel-theme-clear-content-wrapper {
     display: flex;
-    gap: var(--clear-gap);
+    gap: var(--djebel-theme-clear-gap);
     align-items: flex-start;
     flex: 1;
 }
@@ -235,8 +235,8 @@ img {
 /* ============================================
    Main Content
    ============================================ */
-.clear-main {
-    flex: 0 0 var(--clear-main-width);
+.djebel-theme-clear-main {
+    flex: 0 0 var(--djebel-theme-clear-main-width);
     min-width: 0;
     background: transparent;
     border-radius: 0;
@@ -246,98 +246,98 @@ img {
     border: none;
 }
 
-.clear-main .dj-app-page-content {
+.djebel-theme-clear-main .dj-app-page-content {
     padding: 0;
 }
 
 /* ============================================
    Typography
    ============================================ */
-.clear-main h1 {
-    font-family: var(--clear-font-serif);
-    font-size: var(--clear-font-size-h1);
+.djebel-theme-clear-main h1 {
+    font-family: var(--djebel-theme-clear-font-serif);
+    font-size: var(--djebel-theme-clear-font-size-h1);
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: -0.5px;
-    color: var(--clear-text);
+    color: var(--djebel-theme-clear-text);
     margin: 0 0 24px 0;
 }
 
-.clear-main h2 {
-    font-family: var(--clear-font-serif);
-    font-size: var(--clear-font-size-h2);
+.djebel-theme-clear-main h2 {
+    font-family: var(--djebel-theme-clear-font-serif);
+    font-size: var(--djebel-theme-clear-font-size-h2);
     font-weight: 700;
     line-height: 1.25;
     letter-spacing: -0.3px;
-    color: var(--clear-text);
+    color: var(--djebel-theme-clear-text);
     margin: 40px 0 16px 0;
 }
 
-.clear-main h3 {
-    font-family: var(--clear-font-serif);
-    font-size: var(--clear-font-size-h3);
+.djebel-theme-clear-main h3 {
+    font-family: var(--djebel-theme-clear-font-serif);
+    font-size: var(--djebel-theme-clear-font-size-h3);
     font-weight: 700;
     line-height: 1.3;
-    color: var(--clear-text);
+    color: var(--djebel-theme-clear-text);
     margin: 32px 0 12px 0;
 }
 
-.clear-main h2:first-child,
-.clear-main h1:first-child {
+.djebel-theme-clear-main h2:first-child,
+.djebel-theme-clear-main h1:first-child {
     margin-top: 0;
 }
 
-.clear-main p {
+.djebel-theme-clear-main p {
     margin: 0 0 20px 0;
-    color: var(--clear-text);
+    color: var(--djebel-theme-clear-text);
 }
 
-.clear-main ul,
-.clear-main ol {
+.djebel-theme-clear-main ul,
+.djebel-theme-clear-main ol {
     margin: 0 0 20px 0;
     padding-left: 24px;
 }
 
-.clear-main li {
+.djebel-theme-clear-main li {
     margin-bottom: 8px;
 }
 
-.clear-main a {
-    color: var(--clear-link);
+.djebel-theme-clear-main a {
+    color: var(--djebel-theme-clear-link);
     text-decoration: underline;
     text-underline-offset: 3px;
     transition: color 0.2s;
 }
 
-.clear-main a:hover {
-    color: var(--clear-link-hover);
+.djebel-theme-clear-main a:hover {
+    color: var(--djebel-theme-clear-link-hover);
 }
 
 /* Remove underline from nav links inside content */
-.clear-main .dj-app-menu-link,
-.clear-main .dj-app-menu-text {
+.djebel-theme-clear-main .dj-app-menu-link,
+.djebel-theme-clear-main .dj-app-menu-text {
     text-decoration: none;
 }
 
 /* Article separators */
-.clear-main article {
+.djebel-theme-clear-main article {
     margin-bottom: 40px;
     padding-bottom: 40px;
-    border-bottom: 1px solid var(--clear-border);
+    border-bottom: 1px solid var(--djebel-theme-clear-border);
 }
 
-.clear-main article:last-child {
+.djebel-theme-clear-main article:last-child {
     border-bottom: none;
     margin-bottom: 0;
     padding-bottom: 0;
 }
 
 /* Meta text (dates, author) */
-.clear-main .post-meta,
-.clear-main .article-meta {
-    font-family: var(--clear-font-sans);
-    font-size: var(--clear-font-size-meta);
-    color: var(--clear-text-meta);
+.djebel-theme-clear-main .post-meta,
+.djebel-theme-clear-main .article-meta {
+    font-family: var(--djebel-theme-clear-font-sans);
+    font-size: var(--djebel-theme-clear-font-size-meta);
+    color: var(--djebel-theme-clear-text-meta);
     text-transform: uppercase;
     letter-spacing: 0.8px;
     margin-bottom: 24px;
@@ -346,94 +346,94 @@ img {
 /* ============================================
    Homepage Sections
    ============================================ */
-.clear-hero {
+.djebel-theme-clear-hero {
     margin-bottom: 48px;
     padding-bottom: 48px;
-    border-bottom: 1px solid var(--clear-border);
+    border-bottom: 1px solid var(--djebel-theme-clear-border);
 }
 
-.clear-hero h1 {
-    font-size: var(--clear-font-size-h1);
+.djebel-theme-clear-hero h1 {
+    font-size: var(--djebel-theme-clear-font-size-h1);
     margin-bottom: 20px;
 }
 
-.clear-hero p {
+.djebel-theme-clear-hero p {
     font-size: 20px;
     line-height: 1.7;
-    color: var(--clear-text-secondary);
+    color: var(--djebel-theme-clear-text-secondary);
 }
 
-.clear-section {
+.djebel-theme-clear-section {
     margin-bottom: 40px;
     padding-bottom: 40px;
-    border-bottom: 1px solid var(--clear-border-light);
+    border-bottom: 1px solid var(--djebel-theme-clear-border-light);
 }
 
-.clear-section:last-child {
+.djebel-theme-clear-section:last-child {
     border-bottom: none;
 }
 
 /* ============================================
    Sidebar
    ============================================ */
-.clear-sidebar {
-    flex: 0 0 var(--clear-sidebar-width);
+.djebel-theme-clear-sidebar {
+    flex: 0 0 var(--djebel-theme-clear-sidebar-width);
     position: sticky;
     top: 20px;
-    font-family: var(--clear-font-sans);
-    font-size: var(--clear-font-size-sidebar);
+    font-family: var(--djebel-theme-clear-font-sans);
+    font-size: var(--djebel-theme-clear-font-size-sidebar);
     line-height: 1.6;
-    color: var(--clear-text-secondary);
+    color: var(--djebel-theme-clear-text-secondary);
 }
 
-.clear-sidebar-section {
+.djebel-theme-clear-sidebar-section {
     padding: 0 0 24px 0;
     margin-bottom: 24px;
-    border-bottom: 1px solid var(--clear-border);
+    border-bottom: 1px solid var(--djebel-theme-clear-border);
 }
 
-.clear-sidebar-section:last-child {
+.djebel-theme-clear-sidebar-section:last-child {
     border-bottom: none;
     margin-bottom: 0;
     padding-bottom: 0;
 }
 
-.clear-sidebar-heading {
-    font-family: var(--clear-font-sans);
+.djebel-theme-clear-sidebar-heading {
+    font-family: var(--djebel-theme-clear-font-sans);
     font-size: 12px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1.5px;
-    color: var(--clear-text);
+    color: var(--djebel-theme-clear-text);
     margin: 0 0 12px 0;
 }
 
-.clear-sidebar-separator {
+.djebel-theme-clear-sidebar-separator {
     height: 1px;
-    background: var(--clear-border);
+    background: var(--djebel-theme-clear-border);
     margin-bottom: 16px;
     width: 40px;
 }
 
-.clear-sidebar p {
+.djebel-theme-clear-sidebar p {
     margin: 0 0 12px 0;
     font-weight: 400;
 }
 
-.clear-sidebar-link {
-    color: var(--clear-text);
+.djebel-theme-clear-sidebar-link {
+    color: var(--djebel-theme-clear-text);
     text-decoration: underline;
     text-underline-offset: 3px;
     font-weight: 500;
     transition: color 0.2s;
 }
 
-.clear-sidebar-link:hover {
-    color: var(--clear-text-secondary);
+.djebel-theme-clear-sidebar-link:hover {
+    color: var(--djebel-theme-clear-text-secondary);
 }
 
 /* Newsletter in sidebar */
-.clear-sidebar .djebel-simple-newsletter-form {
+.djebel-theme-clear-sidebar .djebel-simple-newsletter-form {
     padding: 0;
     margin: 0;
     box-shadow: none;
@@ -443,63 +443,62 @@ img {
     border-radius: 0;
 }
 
-.clear-sidebar .djebel-simple-newsletter-msg {
+.djebel-theme-clear-sidebar .djebel-simple-newsletter-msg {
     font-size: 14px;
     margin-bottom: 12px;
 }
 
-.clear-sidebar .newsletter-input-group {
+.djebel-theme-clear-sidebar .newsletter-input-group {
     flex-direction: column;
     gap: 8px;
 }
 
-.clear-sidebar .newsletter-email-input {
+.djebel-theme-clear-sidebar .newsletter-email-input {
     width: 100%;
     padding: 10px 12px;
-    border: 1px solid var(--clear-border);
+    border: 1px solid var(--djebel-theme-clear-border);
     border-radius: 4px;
     font-size: 14px;
-    font-family: var(--clear-font-sans);
-    background: var(--clear-bg);
-    color: var(--clear-text);
+    font-family: var(--djebel-theme-clear-font-sans);
+    background: var(--djebel-theme-clear-bg);
+    color: var(--djebel-theme-clear-text);
     transition: border-color 0.2s;
 }
 
-.clear-sidebar .newsletter-email-input:focus {
-    outline: none;
-    border-color: var(--clear-text);
+.djebel-theme-clear-sidebar .newsletter-email-input:focus {
+    border-color: var(--djebel-theme-clear-text);
 }
 
-.clear-sidebar .newsletter-submit-btn {
+.djebel-theme-clear-sidebar .newsletter-submit-btn {
     width: 100%;
     padding: 10px 16px;
-    background: var(--clear-text);
-    color: var(--clear-bg);
+    background: var(--djebel-theme-clear-text);
+    color: var(--djebel-theme-clear-bg);
     border: none;
     border-radius: 4px;
-    font-family: var(--clear-font-sans);
+    font-family: var(--djebel-theme-clear-font-sans);
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
     transition: background 0.2s;
 }
 
-.clear-sidebar .newsletter-submit-btn:hover {
-    background: var(--clear-text-secondary);
+.djebel-theme-clear-sidebar .newsletter-submit-btn:hover {
+    background: var(--djebel-theme-clear-text-secondary);
 }
 
-.clear-sidebar .newsletter-agree-section {
+.djebel-theme-clear-sidebar .newsletter-agree-section {
     margin-top: 8px;
 }
 
-.clear-sidebar .newsletter-checkbox-label {
+.djebel-theme-clear-sidebar .newsletter-checkbox-label {
     font-size: 12px;
-    color: var(--clear-text-meta);
+    color: var(--djebel-theme-clear-text-meta);
     line-height: 1.4;
 }
 
-.clear-sidebar .newsletter-checkbox {
-    accent-color: var(--clear-text);
+.djebel-theme-clear-sidebar .newsletter-checkbox {
+    accent-color: var(--djebel-theme-clear-text);
 }
 
 /* ============================================
@@ -512,7 +511,7 @@ img {
 .djebel-plugin-static-content-post {
     margin-bottom: 32px;
     padding-bottom: 32px;
-    border-bottom: 1px solid var(--clear-border-light);
+    border-bottom: 1px solid var(--djebel-theme-clear-border-light);
 }
 
 .djebel-plugin-static-content-post:last-child {
@@ -520,7 +519,7 @@ img {
 }
 
 .djebel-plugin-static-content-post-title {
-    font-family: var(--clear-font-serif);
+    font-family: var(--djebel-theme-clear-font-serif);
     font-size: 26px;
     font-weight: 700;
     line-height: 1.3;
@@ -528,18 +527,18 @@ img {
 }
 
 .djebel-plugin-static-content-post-title a {
-    color: var(--clear-text);
+    color: var(--djebel-theme-clear-text);
     text-decoration: none;
 }
 
 .djebel-plugin-static-content-post-title a:hover {
-    color: var(--clear-text-secondary);
+    color: var(--djebel-theme-clear-text-secondary);
 }
 
 .djebel-plugin-static-content-post-meta {
-    font-family: var(--clear-font-sans);
-    font-size: var(--clear-font-size-meta);
-    color: var(--clear-text-meta);
+    font-family: var(--djebel-theme-clear-font-sans);
+    font-size: var(--djebel-theme-clear-font-size-meta);
+    color: var(--djebel-theme-clear-text-meta);
     text-transform: uppercase;
     letter-spacing: 0.8px;
     margin-bottom: 12px;
@@ -548,7 +547,7 @@ img {
 .djebel-plugin-static-content-post-summary {
     font-size: 16px;
     line-height: 1.7;
-    color: var(--clear-text-secondary);
+    color: var(--djebel-theme-clear-text-secondary);
 }
 
 .djebel-plugin-static-content-post-tags {
@@ -557,9 +556,9 @@ img {
 
 .djebel-plugin-static-content-tag {
     display: inline-block;
-    font-family: var(--clear-font-sans);
+    font-family: var(--djebel-theme-clear-font-sans);
     font-size: 12px;
-    color: var(--clear-text-meta);
+    color: var(--djebel-theme-clear-text-meta);
     text-transform: uppercase;
     letter-spacing: 0.5px;
     margin-right: 8px;
@@ -567,56 +566,56 @@ img {
 }
 
 .djebel-plugin-static-content-tag:hover {
-    color: var(--clear-text);
+    color: var(--djebel-theme-clear-text);
 }
 
 /* Blog Pagination */
 .djebel-plugin-static-content-pagination {
     margin-top: 40px;
     padding-top: 24px;
-    border-top: 1px solid var(--clear-border);
-    font-family: var(--clear-font-sans);
+    border-top: 1px solid var(--djebel-theme-clear-border);
+    font-family: var(--djebel-theme-clear-font-sans);
     font-size: 14px;
 }
 
 .djebel-plugin-static-content-pagination a {
-    color: var(--clear-text);
+    color: var(--djebel-theme-clear-text);
     text-decoration: none;
     padding: 6px 12px;
     transition: color 0.2s;
 }
 
 .djebel-plugin-static-content-pagination a:hover {
-    color: var(--clear-text-secondary);
+    color: var(--djebel-theme-clear-text-secondary);
 }
 
 /* ============================================
    Single Post - Static Content Plugin
    ============================================ */
 .djebel-plugin-static-content-post-single-title {
-    font-family: var(--clear-font-serif);
-    font-size: var(--clear-font-size-h1);
+    font-family: var(--djebel-theme-clear-font-serif);
+    font-size: var(--djebel-theme-clear-font-size-h1);
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: -0.5px;
-    color: var(--clear-text);
+    color: var(--djebel-theme-clear-text);
     margin: 0 0 16px 0;
 }
 
 .djebel-plugin-static-content-post-single-meta {
-    font-family: var(--clear-font-sans);
-    font-size: var(--clear-font-size-meta);
-    color: var(--clear-text-meta);
+    font-family: var(--djebel-theme-clear-font-sans);
+    font-size: var(--djebel-theme-clear-font-size-meta);
+    color: var(--djebel-theme-clear-text-meta);
     text-transform: uppercase;
     letter-spacing: 0.8px;
     margin-bottom: 40px;
     padding-bottom: 40px;
-    border-bottom: 1px solid var(--clear-border-light);
+    border-bottom: 1px solid var(--djebel-theme-clear-border-light);
 }
 
 .djebel-plugin-static-content-post-single-content {
-    font-size: var(--clear-font-size-body);
-    line-height: var(--clear-line-height-body);
+    font-size: var(--djebel-theme-clear-font-size-body);
+    line-height: var(--djebel-theme-clear-line-height-body);
 }
 
 .djebel-plugin-static-content-post-single-content p {
@@ -626,44 +625,44 @@ img {
 .djebel-plugin-static-content-post-single-tags {
     margin-top: 40px;
     padding-top: 24px;
-    border-top: 1px solid var(--clear-border);
+    border-top: 1px solid var(--djebel-theme-clear-border);
 }
 
 /* Drop cap for first paragraph (James Clear style) */
 .djebel-plugin-static-content-post-single-content > p:first-child::first-letter {
-    font-family: var(--clear-font-serif);
+    font-family: var(--djebel-theme-clear-font-serif);
     font-size: 3.5em;
     float: left;
     line-height: 0.8;
     margin: 6px 8px 0 0;
-    color: var(--clear-text);
+    color: var(--djebel-theme-clear-text);
     font-weight: 700;
 }
 
 /* ============================================
    Blockquote
    ============================================ */
-.clear-main blockquote {
+.djebel-theme-clear-main blockquote {
     margin: 32px 0;
     padding: 0 0 0 24px;
-    border-left: 3px solid var(--clear-border);
+    border-left: 3px solid var(--djebel-theme-clear-border);
     font-style: italic;
-    color: var(--clear-text-secondary);
+    color: var(--djebel-theme-clear-text-secondary);
 }
 
 /* ============================================
    Pre-formatted / Code
    ============================================ */
-.clear-main pre,
-.clear-main code {
+.djebel-theme-clear-main pre,
+.djebel-theme-clear-main code {
     font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
     font-size: 15px;
 }
 
-.clear-main pre {
-    background: var(--clear-bg-off);
+.djebel-theme-clear-main pre {
+    background: var(--djebel-theme-clear-bg-off);
     padding: 20px;
-    border: 1px solid var(--clear-border-light);
+    border: 1px solid var(--djebel-theme-clear-border-light);
     border-radius: 4px;
     overflow-x: auto;
     line-height: 1.5;
@@ -673,11 +672,11 @@ img {
 /* ============================================
    Footer
    ============================================ */
-.clear-footer {
+.djebel-theme-clear-footer {
     text-align: center;
     margin-top: 60px;
     padding: 24px 0;
-    border-top: 1px solid var(--clear-border);
+    border-top: 1px solid var(--djebel-theme-clear-border);
     background: transparent;
     border-radius: 0;
     box-shadow: none;
@@ -686,54 +685,53 @@ img {
     border-bottom: none;
 }
 
-.clear-footer p {
+.djebel-theme-clear-footer p {
     margin: 0;
-    font-family: var(--clear-font-sans);
+    font-family: var(--djebel-theme-clear-font-sans);
     font-size: 13px;
-    color: var(--clear-text-meta);
+    color: var(--djebel-theme-clear-text-meta);
 }
 
 /* ============================================
    Standalone Newsletter (in page content)
    ============================================ */
-.clear-main .djebel-simple-newsletter-form {
-    background: var(--clear-bg-off);
+.djebel-theme-clear-main .djebel-simple-newsletter-form {
+    background: var(--djebel-theme-clear-bg-off);
     border-radius: 4px;
     padding: 32px;
     box-shadow: none;
-    border: 1px solid var(--clear-border-light);
+    border: 1px solid var(--djebel-theme-clear-border-light);
     margin: 32px 0;
     max-width: 100%;
 }
 
-.clear-main .newsletter-email-input {
-    border: 1px solid var(--clear-border);
+.djebel-theme-clear-main .newsletter-email-input {
+    border: 1px solid var(--djebel-theme-clear-border);
     border-radius: 4px;
-    font-family: var(--clear-font-sans);
+    font-family: var(--djebel-theme-clear-font-sans);
     font-size: 15px;
     padding: 12px 16px;
     transition: border-color 0.2s;
 }
 
-.clear-main .newsletter-email-input:focus {
-    outline: none;
-    border-color: var(--clear-text);
+.djebel-theme-clear-main .newsletter-email-input:focus {
+    border-color: var(--djebel-theme-clear-text);
     box-shadow: none;
 }
 
-.clear-main .newsletter-submit-btn {
-    background: var(--clear-text);
-    color: var(--clear-bg);
+.djebel-theme-clear-main .newsletter-submit-btn {
+    background: var(--djebel-theme-clear-text);
+    color: var(--djebel-theme-clear-bg);
     border-radius: 4px;
-    font-family: var(--clear-font-sans);
+    font-family: var(--djebel-theme-clear-font-sans);
     font-size: 15px;
     font-weight: 600;
     padding: 12px 24px;
     transition: background 0.2s;
 }
 
-.clear-main .newsletter-submit-btn:hover {
-    background: var(--clear-text-secondary);
+.djebel-theme-clear-main .newsletter-submit-btn:hover {
+    background: var(--djebel-theme-clear-text-secondary);
     transform: none;
     box-shadow: none;
 }
@@ -744,7 +742,7 @@ img {
 .djebel-faq-item {
     margin-bottom: 24px;
     padding-bottom: 24px;
-    border-bottom: 1px solid var(--clear-border-light);
+    border-bottom: 1px solid var(--djebel-theme-clear-border-light);
 }
 
 .djebel-faq-item:last-child {
@@ -752,15 +750,15 @@ img {
 }
 
 .djebel-faq-question {
-    font-family: var(--clear-font-serif);
+    font-family: var(--djebel-theme-clear-font-serif);
     font-size: 20px;
     font-weight: 700;
     margin-bottom: 8px;
-    color: var(--clear-text);
+    color: var(--djebel-theme-clear-text);
 }
 
 .djebel-faq-answer {
-    color: var(--clear-text-secondary);
+    color: var(--djebel-theme-clear-text-secondary);
     line-height: 1.7;
 }
 
@@ -783,7 +781,7 @@ img {
    Responsive - Tablet
    ============================================ */
 @media (max-width: 1024px) {
-    .clear-site-wrapper {
+    .djebel-theme-clear-site-wrapper {
         width: 90%;
     }
 }
@@ -792,52 +790,52 @@ img {
    Responsive - Mobile
    ============================================ */
 @media (max-width: 768px) {
-    .clear-site-wrapper {
+    .djebel-theme-clear-site-wrapper {
         width: calc(100% - 32px);
         margin: 0 16px;
     }
 
-    .clear-header {
+    .djebel-theme-clear-header {
         padding: 20px 0 16px 0;
     }
 
-    .clear-header-inner {
+    .djebel-theme-clear-header-inner {
         flex-direction: column;
         text-align: center;
         gap: 16px;
     }
 
-    .clear-nav .dj-app-menu-nav {
+    .djebel-theme-clear-nav .dj-app-menu-nav {
         justify-content: center;
     }
 
-    .clear-content-wrapper {
+    .djebel-theme-clear-content-wrapper {
         flex-direction: column;
     }
 
-    .clear-main,
-    .clear-sidebar {
+    .djebel-theme-clear-main,
+    .djebel-theme-clear-sidebar {
         flex: 0 0 100%;
         width: 100%;
     }
 
-    .clear-sidebar {
+    .djebel-theme-clear-sidebar {
         position: static;
         margin-top: 48px;
         padding-top: 32px;
-        border-top: 1px solid var(--clear-border);
+        border-top: 1px solid var(--djebel-theme-clear-border);
     }
 
-    .clear-main h1,
-    .clear-hero h1 {
+    .djebel-theme-clear-main h1,
+    .djebel-theme-clear-hero h1 {
         font-size: 32px;
     }
 
-    .clear-main h2 {
+    .djebel-theme-clear-main h2 {
         font-size: 26px;
     }
 
-    .clear-hero p {
+    .djebel-theme-clear-hero p {
         font-size: 17px;
     }
 
@@ -845,11 +843,11 @@ img {
         font-size: 32px;
     }
 
-    .clear-header-separator {
+    .djebel-theme-clear-header-separator {
         margin-bottom: 24px;
     }
 
-    .clear-footer {
+    .djebel-theme-clear-footer {
         margin-top: 40px;
     }
 }
@@ -862,23 +860,23 @@ img {
         font-size: 16px;
     }
 
-    .clear-main h1,
-    .clear-hero h1 {
+    .djebel-theme-clear-main h1,
+    .djebel-theme-clear-hero h1 {
         font-size: 28px;
     }
 
-    .clear-main h2 {
+    .djebel-theme-clear-main h2 {
         font-size: 22px;
     }
 
-    .clear-nav .dj-app-menu-nav {
+    .djebel-theme-clear-nav .dj-app-menu-nav {
         flex-direction: column;
         align-items: center;
         gap: 4px;
     }
 
-    .clear-nav .dj-app-menu-link,
-    .clear-nav .dj-app-menu-text {
+    .djebel-theme-clear-nav .dj-app-menu-link,
+    .djebel-theme-clear-nav .dj-app-menu-text {
         padding: 8px 12px;
     }
 
@@ -890,15 +888,15 @@ img {
         font-size: 2.8em;
     }
 
-    .clear-main .djebel-simple-newsletter-form {
+    .djebel-theme-clear-main .djebel-simple-newsletter-form {
         padding: 20px;
     }
 
-    .clear-main .newsletter-input-group {
+    .djebel-theme-clear-main .newsletter-input-group {
         flex-direction: column;
     }
 
-    .clear-main .newsletter-submit-btn {
+    .djebel-theme-clear-main .newsletter-submit-btn {
         width: 100%;
     }
 }
