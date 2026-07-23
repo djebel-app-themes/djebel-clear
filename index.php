@@ -14,9 +14,12 @@ company_name: Orbisius
 author_uri: https://orbisius.com
 text_domain: djebel-theme-clear
 */
+
+$theme_obj = Djebel_Theme_Clear::getInstance();
+$newsletter_args = $theme_obj->getNewsletterShortcodeArgs();
 ?>
 <!DOCTYPE html>
-<html lang="bg">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -53,15 +56,10 @@ text_domain: djebel-theme-clear
 
             <!-- Sidebar -->
             <aside class="djebel-theme-clear-sidebar">
-                <div class="djebel-theme-clear-sidebar-section djebel-theme-clear-sidebar-about">
-                    <h3 class="djebel-theme-clear-sidebar-heading">За мен</h3>
-                    <div class="djebel-theme-clear-sidebar-separator"></div>
-                    <p>Пиша за предприемачество, продуктивност и създаване на неща онлайн. Вярвам в това да започваш с малки стъпки, да бъдеш постоянен и да споделяш наученото по пътя.</p>
-                    <a href="__SITE_WEB_PATH__/about" class="djebel-theme-clear-sidebar-link">Научи повече &rarr;</a>
-                </div>
+                [djebel_clear_sidebar_about]
 
                 <div class="djebel-theme-clear-sidebar-section djebel-theme-clear-sidebar-newsletter">
-                    [djebel-simple-newsletter cta_text="Абонирай се за бюлетина ми" email_placeholder="Въведи своя имейл адрес" submit_text="Абонирай се" code_placeholder="Въведи кода" verify_text="Потвърди" agree_text="Съгласен съм да получавам известия" render_agree=1 auto_focus=0]
+                    [djebel-simple-newsletter<?php echo $newsletter_args; ?> render_agree=1 auto_focus=0]
                 </div>
             </aside>
 
