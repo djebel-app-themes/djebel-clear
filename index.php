@@ -17,6 +17,16 @@ text_domain: djebel-theme-clear
 
 $theme_obj = Djebel_Theme_Clear::getInstance();
 $newsletter_args = $theme_obj->getNewsletterShortcodeArgs();
+
+// Stays empty on a blog post and on the blog list, which bring a heading of their own.
+$content_title = '';
+
+if (class_exists('Djebel_Plugin_SEO', false)) {
+    $seo_obj = Djebel_Plugin_SEO::getInstance();
+    $content_title = $seo_obj->getContentTitle();
+}
+
+$content_title_esc = Djebel_App_HTML::escHtml($content_title);
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -50,6 +60,9 @@ $newsletter_args = $theme_obj->getNewsletterShortcodeArgs();
             <!-- Main Content -->
             <main class="djebel-theme-clear-main dj-app-content">
                 <div class="dj-app-page-content">
+                    <?php if (!empty($content_title)) : ?>
+                        <h1><?php echo $content_title_esc; ?></h1>
+                    <?php endif; ?>
                     [djebel_page_content]
                 </div>
             </main>

@@ -5,7 +5,7 @@ $obj->register();
 
 /**
  * Clear theme helper — the theme is design only; every text string comes from
- * the site's config ([site] / [theme] app.ini sections).
+ * the site's config ([site] / [theme] sections).
  */
 class Djebel_Theme_Clear
 {
@@ -163,7 +163,7 @@ class Djebel_Theme_Clear
     }
 
     /**
-     * Blog listing heading driven by [theme] blog_heading (default: Blog).
+     * Main heading of the blog listing, driven by [theme] blog_heading (default: Blog).
      */
     public function renderBlogHeading($params = [])
     {
@@ -175,7 +175,7 @@ class Djebel_Theme_Clear
         }
 
         $blog_heading_esc = Djebel_App_HTML::escHtml($blog_heading);
-        $heading_html = '<h2>' . $blog_heading_esc . '</h2>';
+        $heading_html = "\n<h1>" . $blog_heading_esc . "</h1>\n";
 
         return $heading_html;
     }
