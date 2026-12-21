@@ -119,6 +119,76 @@ class Djebel_Theme_Clear_Test extends TestCase
     }
 
     /**
+     * The listener of the spot tests: prints the name of the spot it was called in.
+     */
+    public function printSpotName($ctx = [])
+    {
+        $hook_name = Dj_App_Hooks::getCurrentAction();
+        $spot_name = basename($hook_name);
+
+        echo "spot:{$spot_name}\n";
+    }
+
+    /**
+     * Renders the page shell with the spot listener on the given hook.
+     * @param string $hook_name
+     * @return Dj_App_Result success once the listener came off; html: the page
+     */
+    private function renderShellWithSpots($hook_name)
+    {
+        $res_obj = new Dj_App_Result();
+        Dj_App_Hooks::addAction($hook_name, [$this, 'printSpotName']);
+
+        try {
+            $res_obj->html = $this->renderShell('About me');
+        } finally {
+            $is_listener_removed = Dj_App_Hooks::removeAction($hook_name, [$this, 'printSpotName']);
+        }
+
+        $res_obj->status($is_listener_removed);
+
+        return $res_obj;
+    }
+
+    /**
+     * Pins the spots a plugin can print in: one at the start and one at the end of each part, inside
+     * its tag, so what a plugin prints there looks like that part.
+     */
+    public function testShellOpensASpotAtEachEndOfEachPart()
+    {
+        $shell_res_obj = $this->renderShellWithSpots('app.theme.clear.*');
+
+        $this->assertTrue($shell_res_obj->isSuccess());
+
+        // The opening and closing tag of the four parts, and what the listener printed
+        $parts_regex = '#</?(?:header|main|aside|footer)\b|spot:\w+#';
+        $parts_count = preg_match_all($parts_regex, $shell_res_obj->html, $matches);
+
+        $expected_parts = [
+            '<header', 'spot:header_start', 'spot:header_end', '</header',
+            '<main', 'spot:content_start', 'spot:content_end', '</main',
+            '<aside', 'spot:sidebar_start', 'spot:sidebar_end', '</aside',
+            '<footer', 'spot:footer_start', 'spot:footer_end', '</footer',
+        ];
+
+        $this->assertNotEmpty($parts_count);
+        $this->assertSame($expected_parts, $matches[0]);
+    }
+
+    /**
+     * Pins that a plugin reaches a spot without knowing which theme the site uses.
+     */
+    public function testASpotIsReachedWithoutTheNameOfTheTheme()
+    {
+        $shell_res_obj = $this->renderShellWithSpots('app.theme.*.sidebar_end');
+        $spot_count = substr_count($shell_res_obj->html, 'spot:');
+
+        $this->assertTrue($shell_res_obj->isSuccess());
+        $this->assertSame(1, $spot_count);
+        $this->assertStringContainsString('spot:sidebar_end', $shell_res_obj->html);
+    }
+
+    /**
      * Pins the blog list's heading as the page's main one, with the site's own text in it.
      */
     public function testRenderBlogHeadingPrintsAMainHeading()

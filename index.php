@@ -41,6 +41,7 @@ $content_title_esc = Djebel_App_HTML::escHtml($content_title);
 
         <!-- Header -->
         <header class="djebel-theme-clear-header">
+            <?php Dj_App_Hooks::doAction('app.theme.clear.header_start'); ?>
             <div class="djebel-theme-clear-header-inner">
                 <div class="djebel-theme-clear-site-name">
                     <a href="__SITE_WEB_PATH__/" class="djebel-theme-clear-site-name-link">__SITE_TITLE__</a>
@@ -49,6 +50,7 @@ $content_title_esc = Djebel_App_HTML::escHtml($content_title);
                     [djebel_page_nav]
                 </nav>
             </div>
+            <?php Dj_App_Hooks::doAction('app.theme.clear.header_end'); ?>
         </header>
 
         <!-- Separator -->
@@ -59,28 +61,34 @@ $content_title_esc = Djebel_App_HTML::escHtml($content_title);
 
             <!-- Main Content -->
             <main class="djebel-theme-clear-main dj-app-content">
+                <?php Dj_App_Hooks::doAction('app.theme.clear.content_start'); ?>
                 <div class="dj-app-page-content">
                     <?php if (!empty($content_title)) : ?>
                         <h1><?php echo $content_title_esc; ?></h1>
                     <?php endif; ?>
                     [djebel_page_content]
                 </div>
+                <?php Dj_App_Hooks::doAction('app.theme.clear.content_end'); ?>
             </main>
 
             <!-- Sidebar -->
             <aside class="djebel-theme-clear-sidebar">
+                <?php Dj_App_Hooks::doAction('app.theme.clear.sidebar_start'); ?>
                 [djebel_clear_sidebar_about]
 
                 <div class="djebel-theme-clear-sidebar-section djebel-theme-clear-sidebar-newsletter">
                     [djebel-simple-newsletter<?php echo $newsletter_args; ?> render_agree=1 auto_focus=0]
                 </div>
+                <?php Dj_App_Hooks::doAction('app.theme.clear.sidebar_end'); ?>
             </aside>
 
         </div>
 
         <!-- Footer -->
         <footer class="djebel-theme-clear-footer dj-app-footer">
+            <?php Dj_App_Hooks::doAction('app.theme.clear.footer_start'); ?>
             [djebel_page_footer]
+            <?php Dj_App_Hooks::doAction('app.theme.clear.footer_end'); ?>
         </footer>
 
     </div>
