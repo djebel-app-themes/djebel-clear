@@ -1,18 +1,18 @@
 <?php
 /*
-theme_name: Clear
-theme_uri: https://github.com/djebel-app-themes/djebel-clear
-description: Clean, minimal blog theme inspired by James Clear. Large serif fonts, centered layout with sidebar. Built for entrepreneurs and bloggers.
-version: 1.0.0
-tags: minimal, clean, blog, entrepreneur, serif, sidebar, reading
-stable_version: 1.0.0
-min_php_ver: 5.6
-min_dj_app_ver: 1.0.0
-tested_with_dj_app_ver: 1.0.0
-author_name: Svetoslav Marinov (Slavi)
-company_name: Orbisius
-author_uri: https://orbisius.com
-text_domain: djebel-theme-clear
+dj_theme_name: Clear
+dj_theme_uri: https://github.com/djebel-app-themes/djebel-clear
+dj_description: Clean, minimal blog theme inspired by James Clear. Large serif fonts, centered layout with sidebar. Built for entrepreneurs and bloggers.
+dj_version: 1.0.0
+dj_tags: minimal, clean, blog, entrepreneur, serif, sidebar, reading
+dj_stable_version: 1.0.0
+dj_min_php_ver: 5.6
+dj_min_dj_app_ver: 1.0.0
+dj_tested_with_dj_app_ver: 1.0.0
+dj_author_name: Svetoslav Marinov (Slavi)
+dj_company_name: Orbisius
+dj_author_uri: https://orbisius.com
+dj_text_domain: djebel-theme-clear
 */
 
 $theme_obj = Djebel_Theme_Clear::getInstance();
