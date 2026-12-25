@@ -670,6 +670,37 @@ img {
 }
 
 /* ============================================
+   Tables
+   ============================================ */
+.djebel-theme-clear-main table {
+    width: 100%;
+    margin: 24px 0 32px 0;
+    border-collapse: collapse;
+    line-height: 1.5;
+}
+
+.djebel-theme-clear-main th,
+.djebel-theme-clear-main td {
+    padding: 12px 20px 12px 0;
+    border-bottom: 1px solid var(--djebel-theme-clear-border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.djebel-theme-clear-main th:last-child,
+.djebel-theme-clear-main td:last-child {
+    padding-right: 0;
+}
+
+.djebel-theme-clear-main th {
+    padding-top: 0;
+    font-family: var(--djebel-theme-clear-font-sans);
+    font-size: var(--djebel-theme-clear-font-size-meta);
+    font-weight: 600;
+    color: var(--djebel-theme-clear-text-secondary);
+}
+
+/* ============================================
    Footer
    ============================================ */
 .djebel-theme-clear-footer {
