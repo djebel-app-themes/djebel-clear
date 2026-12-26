@@ -694,10 +694,7 @@ img {
 
 .djebel-theme-clear-main th {
     padding-top: 0;
-    font-family: var(--djebel-theme-clear-font-sans);
-    font-size: var(--djebel-theme-clear-font-size-meta);
-    font-weight: 600;
-    color: var(--djebel-theme-clear-text-secondary);
+    font-weight: 700;
 }
 
 /* ============================================
