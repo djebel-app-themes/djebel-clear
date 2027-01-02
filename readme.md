@@ -38,7 +38,8 @@ All under `[theme]`, and each is optional:
 ## Font
 
 The whole site has one font: the text, the headings, the menus, the sidebar and the forms. It is
-`--djebel-theme-clear-font` at the top of `css/style.css`. Only code has a font of its own.
+`--djebel-theme-clear-font` at the top of `css/style.css`. Only code has a font of its own. The text in
+the sidebar and the forms also has the size and color of the main text.
 
 ## Menus
 

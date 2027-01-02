@@ -26,7 +26,6 @@
     --djebel-theme-clear-font-size-h3: 22px;
     --djebel-theme-clear-font-size-nav: 16px;
     --djebel-theme-clear-font-size-meta: 13px;
-    --djebel-theme-clear-font-size-sidebar: 15px;
 
     /* Layout */
     --djebel-theme-clear-max-width: 1100px;
@@ -386,9 +385,6 @@ img {
     flex: 0 0 var(--djebel-theme-clear-sidebar-width);
     position: sticky;
     top: 20px;
-    font-size: var(--djebel-theme-clear-font-size-sidebar);
-    line-height: 1.6;
-    color: var(--djebel-theme-clear-text-secondary);
 }
 
 .djebel-theme-clear-sidebar-section {
@@ -443,10 +439,10 @@ img {
 .djebel-theme-clear .djebel-plugin-simple-newsletter-code-input,
 .djebel-theme-clear .djebel-plugin-contact-email-input,
 .djebel-theme-clear .djebel-plugin-contact-message-textarea {
-    padding: 10px 12px;
+    padding: 10px 8px;
     border: 1px solid var(--djebel-theme-clear-border-field);
     border-radius: 4px;
-    font-size: var(--djebel-theme-clear-font-size-sidebar);
+    font-size: inherit;
     background: var(--djebel-theme-clear-bg);
     color: var(--djebel-theme-clear-text);
     transition: border-color 0.2s;
@@ -466,7 +462,7 @@ img {
     color: var(--djebel-theme-clear-bg);
     border: none;
     border-radius: 4px;
-    font-size: var(--djebel-theme-clear-font-size-sidebar);
+    font-size: inherit;
     font-weight: 600;
     cursor: pointer;
     transition: background 0.2s;
