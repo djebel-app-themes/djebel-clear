@@ -223,6 +223,33 @@ class Djebel_Theme_Clear_Test extends TestCase
     }
 
     /**
+     * Pins that the site has one font: each rule that sets one takes the theme's or its parent's, and
+     * only code is different. A second font makes the sidebar look like another site's.
+     */
+    public function testStylesheetSetsOneFont()
+    {
+        $css_file = dirname(__DIR__) . '/css/style.css';
+        $read_res_obj = Dj_App_File_Util::read($css_file);
+
+        $this->assertTrue($read_res_obj->isSuccess(), 'the stylesheet is read');
+
+        // font-family: inherit;
+        $font_regex = '#font-family:\s*([^;]+);#';
+        $fonts_count = preg_match_all($font_regex, $read_res_obj->output, $matches);
+        $allowed_fonts = [ 'var(--djebel-theme-clear-font)', 'inherit', ];
+
+        $this->assertNotEmpty($fonts_count);
+
+        foreach ($matches[1] as $font) {
+            if (strpos($font, 'monospace') !== false) {
+                continue;
+            }
+
+            $this->assertContains($font, $allowed_fonts);
+        }
+    }
+
+    /**
      * Pins the blog list's heading as the page's main one, with the site's own text in it.
      */
     public function testRenderBlogHeadingPrintsAMainHeading()

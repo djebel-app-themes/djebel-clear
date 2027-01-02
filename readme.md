@@ -1,6 +1,6 @@
 # Djebel Clear
 
-A clean, minimal blog theme: large serif type, a centered column and a sidebar. It holds design only;
+A clean, minimal blog theme: large type in one font, a centered column and a sidebar. It holds design only;
 every text it shows comes from the site's config.
 
 ## Setup
@@ -34,6 +34,11 @@ All under `[theme]`, and each is optional:
 | `newsletter_cta_text`, `newsletter_email_placeholder`, `newsletter_submit_text` | the sidebar's newsletter form |
 | `newsletter_code_placeholder`, `newsletter_verify_text`, `newsletter_agree_text` | the same form, after the email is sent |
 | `blog_heading` | the main heading of the blog list, `Blog` when not set |
+
+## Font
+
+The whole site has one font: the text, the headings, the menus, the sidebar and the forms. It is
+`--djebel-theme-clear-font` at the top of `css/style.css`. Only code has a font of its own.
 
 ## Menus
 

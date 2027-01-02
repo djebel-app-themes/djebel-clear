@@ -12,13 +12,13 @@
     --djebel-theme-clear-text-meta: #999999;
     --djebel-theme-clear-border: #e5e5e5;
     --djebel-theme-clear-border-light: #f0f0f0;
+    --djebel-theme-clear-border-field: #767676;
     --djebel-theme-clear-link: #1a1a1a;
     --djebel-theme-clear-link-hover: #555555;
     --djebel-theme-clear-accent: #1a1a1a;
 
     /* Typography */
-    --djebel-theme-clear-font-serif: Georgia, 'Times New Roman', 'Noto Serif', serif;
-    --djebel-theme-clear-font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    --djebel-theme-clear-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
     --djebel-theme-clear-font-size-body: 18px;
     --djebel-theme-clear-line-height-body: 1.8;
     --djebel-theme-clear-font-size-h1: 42px;
@@ -49,7 +49,7 @@ html {
 }
 
 body {
-    font-family: var(--djebel-theme-clear-font-serif);
+    font-family: var(--djebel-theme-clear-font);
     font-size: var(--djebel-theme-clear-font-size-body);
     line-height: var(--djebel-theme-clear-line-height-body);
     color: var(--djebel-theme-clear-text);
@@ -58,6 +58,16 @@ body {
     padding: 0;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+}
+
+/* A browser gives form fields a font of their own, and the FAQ plugin sets one. The whole site has
+   one font, the body's */
+button,
+input,
+select,
+textarea,
+.djebel-theme-clear .djebel-plugin-faq-container {
+    font-family: inherit;
 }
 
 img {
@@ -92,7 +102,6 @@ img {
 }
 
 .djebel-theme-clear-site-name {
-    font-family: var(--djebel-theme-clear-font-sans);
     font-size: 18px;
     font-weight: 700;
     letter-spacing: 3px;
@@ -147,7 +156,6 @@ img {
     text-decoration: none;
     border-radius: 0;
     color: var(--djebel-theme-clear-text);
-    font-family: var(--djebel-theme-clear-font-sans);
     font-size: var(--djebel-theme-clear-font-size-nav);
     font-weight: 500;
     letter-spacing: 0.5px;
@@ -256,7 +264,6 @@ img {
    Typography
    ============================================ */
 .djebel-theme-clear-main h1 {
-    font-family: var(--djebel-theme-clear-font-serif);
     font-size: var(--djebel-theme-clear-font-size-h1);
     font-weight: 700;
     line-height: 1.2;
@@ -266,7 +273,6 @@ img {
 }
 
 .djebel-theme-clear-main h2 {
-    font-family: var(--djebel-theme-clear-font-serif);
     font-size: var(--djebel-theme-clear-font-size-h2);
     font-weight: 700;
     line-height: 1.25;
@@ -276,7 +282,6 @@ img {
 }
 
 .djebel-theme-clear-main h3 {
-    font-family: var(--djebel-theme-clear-font-serif);
     font-size: var(--djebel-theme-clear-font-size-h3);
     font-weight: 700;
     line-height: 1.3;
@@ -337,7 +342,6 @@ img {
 /* Meta text (dates, author) */
 .djebel-theme-clear-main .post-meta,
 .djebel-theme-clear-main .article-meta {
-    font-family: var(--djebel-theme-clear-font-sans);
     font-size: var(--djebel-theme-clear-font-size-meta);
     color: var(--djebel-theme-clear-text-meta);
     text-transform: uppercase;
@@ -382,7 +386,6 @@ img {
     flex: 0 0 var(--djebel-theme-clear-sidebar-width);
     position: sticky;
     top: 20px;
-    font-family: var(--djebel-theme-clear-font-sans);
     font-size: var(--djebel-theme-clear-font-size-sidebar);
     line-height: 1.6;
     color: var(--djebel-theme-clear-text-secondary);
@@ -401,7 +404,6 @@ img {
 }
 
 .djebel-theme-clear-sidebar-heading {
-    font-family: var(--djebel-theme-clear-font-sans);
     font-size: 12px;
     font-weight: 700;
     text-transform: uppercase;
@@ -434,72 +436,49 @@ img {
     color: var(--djebel-theme-clear-text-secondary);
 }
 
-/* Newsletter in sidebar */
-.djebel-theme-clear-sidebar .djebel-simple-newsletter-form {
-    padding: 0;
-    margin: 0;
-    box-shadow: none;
-    border: none;
-    background: transparent;
-    max-width: 100%;
-    border-radius: 0;
-}
-
-.djebel-theme-clear-sidebar .djebel-simple-newsletter-msg {
-    font-size: 14px;
-    margin-bottom: 12px;
-}
-
-.djebel-theme-clear-sidebar .newsletter-input-group {
-    flex-direction: column;
-    gap: 8px;
-}
-
-.djebel-theme-clear-sidebar .newsletter-email-input {
-    width: 100%;
+/* ============================================
+   Forms - Newsletter and Contact Plugins
+   ============================================ */
+.djebel-theme-clear .djebel-plugin-simple-newsletter-email-input,
+.djebel-theme-clear .djebel-plugin-simple-newsletter-code-input,
+.djebel-theme-clear .djebel-plugin-contact-email-input,
+.djebel-theme-clear .djebel-plugin-contact-message-textarea {
     padding: 10px 12px;
-    border: 1px solid var(--djebel-theme-clear-border);
+    border: 1px solid var(--djebel-theme-clear-border-field);
     border-radius: 4px;
-    font-size: 14px;
-    font-family: var(--djebel-theme-clear-font-sans);
+    font-size: var(--djebel-theme-clear-font-size-sidebar);
     background: var(--djebel-theme-clear-bg);
     color: var(--djebel-theme-clear-text);
     transition: border-color 0.2s;
 }
 
-.djebel-theme-clear-sidebar .newsletter-email-input:focus {
+.djebel-theme-clear .djebel-plugin-simple-newsletter-email-input:focus,
+.djebel-theme-clear .djebel-plugin-simple-newsletter-code-input:focus,
+.djebel-theme-clear .djebel-plugin-contact-email-input:focus,
+.djebel-theme-clear .djebel-plugin-contact-message-textarea:focus {
     border-color: var(--djebel-theme-clear-text);
 }
 
-.djebel-theme-clear-sidebar .newsletter-submit-btn {
-    width: 100%;
-    padding: 10px 16px;
+.djebel-theme-clear .djebel-plugin-simple-newsletter-submit-btn,
+.djebel-theme-clear .djebel-plugin-contact-submit-btn {
+    padding: 10px 18px;
     background: var(--djebel-theme-clear-text);
     color: var(--djebel-theme-clear-bg);
     border: none;
     border-radius: 4px;
-    font-family: var(--djebel-theme-clear-font-sans);
-    font-size: 14px;
+    font-size: var(--djebel-theme-clear-font-size-sidebar);
     font-weight: 600;
     cursor: pointer;
     transition: background 0.2s;
 }
 
-.djebel-theme-clear-sidebar .newsletter-submit-btn:hover {
+.djebel-theme-clear .djebel-plugin-simple-newsletter-submit-btn:hover,
+.djebel-theme-clear .djebel-plugin-contact-submit-btn:hover {
     background: var(--djebel-theme-clear-text-secondary);
 }
 
-.djebel-theme-clear-sidebar .newsletter-agree-section {
-    margin-top: 8px;
-}
-
-.djebel-theme-clear-sidebar .newsletter-checkbox-label {
-    font-size: 12px;
-    color: var(--djebel-theme-clear-text-meta);
-    line-height: 1.4;
-}
-
-.djebel-theme-clear-sidebar .newsletter-checkbox {
+.djebel-theme-clear .djebel-plugin-simple-newsletter-checkbox,
+.djebel-theme-clear .djebel-plugin-contact-checkbox {
     accent-color: var(--djebel-theme-clear-text);
 }
 
@@ -521,7 +500,6 @@ img {
 }
 
 .djebel-plugin-static-content-post-title {
-    font-family: var(--djebel-theme-clear-font-serif);
     font-size: 26px;
     font-weight: 700;
     line-height: 1.3;
@@ -538,7 +516,6 @@ img {
 }
 
 .djebel-plugin-static-content-post-meta {
-    font-family: var(--djebel-theme-clear-font-sans);
     font-size: var(--djebel-theme-clear-font-size-meta);
     color: var(--djebel-theme-clear-text-meta);
     text-transform: uppercase;
@@ -558,7 +535,6 @@ img {
 
 .djebel-plugin-static-content-tag {
     display: inline-block;
-    font-family: var(--djebel-theme-clear-font-sans);
     font-size: 12px;
     color: var(--djebel-theme-clear-text-meta);
     text-transform: uppercase;
@@ -576,7 +552,6 @@ img {
     margin-top: 40px;
     padding-top: 24px;
     border-top: 1px solid var(--djebel-theme-clear-border);
-    font-family: var(--djebel-theme-clear-font-sans);
     font-size: 14px;
 }
 
@@ -595,7 +570,6 @@ img {
    Single Post - Static Content Plugin
    ============================================ */
 .djebel-plugin-static-content-post-single-title {
-    font-family: var(--djebel-theme-clear-font-serif);
     font-size: var(--djebel-theme-clear-font-size-h1);
     font-weight: 700;
     line-height: 1.2;
@@ -605,7 +579,6 @@ img {
 }
 
 .djebel-plugin-static-content-post-single-meta {
-    font-family: var(--djebel-theme-clear-font-sans);
     font-size: var(--djebel-theme-clear-font-size-meta);
     color: var(--djebel-theme-clear-text-meta);
     text-transform: uppercase;
@@ -632,7 +605,6 @@ img {
 
 /* Drop cap for first paragraph (James Clear style) */
 .djebel-plugin-static-content-post-single-content > p:first-child::first-letter {
-    font-family: var(--djebel-theme-clear-font-serif);
     font-size: 3.5em;
     float: left;
     line-height: 0.8;
@@ -713,13 +685,17 @@ img {
     border-left: none;
     border-right: none;
     border-bottom: none;
+    font-size: 14px;
+    color: var(--djebel-theme-clear-text-secondary);
+}
+
+.djebel-theme-clear-footer a {
+    color: inherit;
+    text-underline-offset: 3px;
 }
 
 .djebel-theme-clear-footer p {
     margin: 0;
-    font-family: var(--djebel-theme-clear-font-sans);
-    font-size: 13px;
-    color: var(--djebel-theme-clear-text-meta);
 }
 
 .djebel-theme-clear-footer-nav {
@@ -740,45 +716,12 @@ img {
 /* ============================================
    Standalone Newsletter (in page content)
    ============================================ */
-.djebel-theme-clear-main .djebel-simple-newsletter-form {
+.djebel-theme-clear-main .djebel-plugin-simple-newsletter-form {
     background: var(--djebel-theme-clear-bg-off);
     border-radius: 4px;
     padding: 32px;
-    box-shadow: none;
     border: 1px solid var(--djebel-theme-clear-border-light);
     margin: 32px 0;
-    max-width: 100%;
-}
-
-.djebel-theme-clear-main .newsletter-email-input {
-    border: 1px solid var(--djebel-theme-clear-border);
-    border-radius: 4px;
-    font-family: var(--djebel-theme-clear-font-sans);
-    font-size: 15px;
-    padding: 12px 16px;
-    transition: border-color 0.2s;
-}
-
-.djebel-theme-clear-main .newsletter-email-input:focus {
-    border-color: var(--djebel-theme-clear-text);
-    box-shadow: none;
-}
-
-.djebel-theme-clear-main .newsletter-submit-btn {
-    background: var(--djebel-theme-clear-text);
-    color: var(--djebel-theme-clear-bg);
-    border-radius: 4px;
-    font-family: var(--djebel-theme-clear-font-sans);
-    font-size: 15px;
-    font-weight: 600;
-    padding: 12px 24px;
-    transition: background 0.2s;
-}
-
-.djebel-theme-clear-main .newsletter-submit-btn:hover {
-    background: var(--djebel-theme-clear-text-secondary);
-    transform: none;
-    box-shadow: none;
 }
 
 /* ============================================
@@ -795,7 +738,6 @@ img {
 }
 
 .djebel-faq-question {
-    font-family: var(--djebel-theme-clear-font-serif);
     font-size: 20px;
     font-weight: 700;
     margin-bottom: 8px;
@@ -933,15 +875,12 @@ img {
         font-size: 2.8em;
     }
 
-    .djebel-theme-clear-main .djebel-simple-newsletter-form {
+    .djebel-theme-clear-main .djebel-plugin-simple-newsletter-form {
         padding: 20px;
     }
 
-    .djebel-theme-clear-main .newsletter-input-group {
-        flex-direction: column;
-    }
-
-    .djebel-theme-clear-main .newsletter-submit-btn {
+    .djebel-theme-clear .djebel-plugin-simple-newsletter-submit-btn,
+    .djebel-theme-clear .djebel-plugin-contact-submit-btn {
         width: 100%;
     }
 }

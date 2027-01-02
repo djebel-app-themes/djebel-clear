@@ -2,9 +2,9 @@
 /*
 dj_theme_name: Clear
 dj_theme_uri: https://github.com/djebel-app-themes/djebel-clear
-dj_description: Clean, minimal blog theme inspired by James Clear. Large serif fonts, centered layout with sidebar. Built for entrepreneurs and bloggers.
+dj_description: Clean, minimal blog theme inspired by James Clear. Large type in one font, centered layout with sidebar. Built for entrepreneurs and bloggers.
 dj_version: 1.0.0
-dj_tags: minimal, clean, blog, entrepreneur, serif, sidebar, reading
+dj_tags: minimal, clean, blog, entrepreneur, sidebar, reading
 dj_stable_version: 1.0.0
 dj_min_php_ver: 5.6
 dj_min_dj_app_ver: 1.0.0
