@@ -35,6 +35,18 @@ All under `[theme]`, and each is optional:
 | `newsletter_code_placeholder`, `newsletter_verify_text`, `newsletter_agree_text` | the same form, after the email is sent |
 | `blog_heading` | the main heading of the blog list, `Blog` when not set |
 
+## Menus
+
+The header draws the site's `[page_nav]`. A site with a `[page_footer_nav]` section, with the same kind of
+entries, gets a second, smaller menu in the footer. Without one the footer stays as it is. It needs a
+djebel-app whose `[djebel_page_nav]` takes `nav`: an older one draws the main menu there again.
+
+```ini
+[page_footer_nav]
+faq.title = FAQ
+faq.url = /faq
+```
+
 ## Spots for plugins
 
 A plugin prints into these without anyone editing the template. Each sits inside its part's tag:

@@ -27,6 +27,9 @@ if (class_exists('Djebel_Plugin_SEO', false)) {
 }
 
 $content_title_esc = Djebel_App_HTML::escHtml($content_title);
+
+$options_obj = Dj_App_Options::getInstance();
+$footer_nav = $options_obj->get('page_footer_nav');
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -87,6 +90,11 @@ $content_title_esc = Djebel_App_HTML::escHtml($content_title);
         <!-- Footer -->
         <footer class="djebel-theme-clear-footer dj-app-footer">
             <?php Dj_App_Hooks::doAction('app.theme.clear.footer_start'); ?>
+            <?php if (!empty($footer_nav)) : ?>
+                <nav class="djebel-theme-clear-nav djebel-theme-clear-footer-nav">
+                    [djebel_page_nav nav="page_footer_nav"]
+                </nav>
+            <?php endif; ?>
             [djebel_page_footer]
             <?php Dj_App_Hooks::doAction('app.theme.clear.footer_end'); ?>
         </footer>

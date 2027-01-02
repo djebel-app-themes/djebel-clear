@@ -189,6 +189,40 @@ class Djebel_Theme_Clear_Test extends TestCase
     }
 
     /**
+     * Pins that the footer has a menu only on a site with a [page_footer_nav], so the others look as they
+     * did, and that the header keeps the site's main menu.
+     */
+    public function testShellHasAFooterMenuOnlyWhenTheSiteHasOne()
+    {
+        $options_obj = Dj_App_Options::getInstance();
+        $options_data = $options_obj->toArray();
+        $plain_options_data = $options_data;
+        unset($plain_options_data['page_footer_nav']);
+
+        $nav_options_data = $plain_options_data;
+        $nav_options_data['page_footer_nav']['faq'] = [ 'title' => 'FAQ', 'url' => '/faq', ];
+
+        try {
+            $options_obj->setData($plain_options_data);
+            $plain_html = $this->renderShell('About me');
+
+            $options_obj->setData($nav_options_data);
+            $nav_html = $this->renderShell('About me');
+        } finally {
+            $options_obj->setData($options_data);
+        }
+
+        $footer_tag = '[djebel_page_nav nav="page_footer_nav"]';
+        $footer_pos = strpos($nav_html, '<footer');
+        $footer_tag_pos = strpos($nav_html, $footer_tag);
+
+        $this->assertStringNotContainsString($footer_tag, $plain_html);
+        $this->assertNotFalse($footer_tag_pos, 'the footer menu is there');
+        $this->assertGreaterThan($footer_pos, $footer_tag_pos, 'it is inside the footer');
+        $this->assertStringContainsString('[djebel_page_nav]', $nav_html, 'the header menu stays');
+    }
+
+    /**
      * Pins the blog list's heading as the page's main one, with the site's own text in it.
      */
     public function testRenderBlogHeadingPrintsAMainHeading()

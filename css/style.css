@@ -191,6 +191,8 @@ img {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
+/* focus-within opens it for somebody who uses the keyboard */
+.djebel-theme-clear-nav .dj-app-menu-item:focus-within .dj-app-submenu,
 .djebel-theme-clear-nav .dj-app-menu-item:hover .dj-app-submenu {
     opacity: 1;
     visibility: visible;
@@ -718,6 +720,21 @@ img {
     font-family: var(--djebel-theme-clear-font-sans);
     font-size: 13px;
     color: var(--djebel-theme-clear-text-meta);
+}
+
+.djebel-theme-clear-footer-nav {
+    margin-bottom: 16px;
+}
+
+/* Two classes before the item's, so these win over the header menu's rules, also on a phone */
+.djebel-theme-clear-footer .djebel-theme-clear-footer-nav .dj-app-menu-nav {
+    flex-direction: row;
+    justify-content: center;
+}
+
+.djebel-theme-clear-footer .djebel-theme-clear-footer-nav .dj-app-menu-link,
+.djebel-theme-clear-footer .djebel-theme-clear-footer-nav .dj-app-menu-text {
+    font-size: 14px;
 }
 
 /* ============================================
